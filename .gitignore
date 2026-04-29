@@ -1,0 +1,31 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.conda/
+
+build/
+.conda/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# OS
+.DS_Store
+
+# AI logs — tracked structure, ignored content
+.ai-log/*.jsonl
+
+#my note
+lam_note.txt
+.test_chatbot.py
+
+#chromadb
+./src/backend/rag/chroma_db
+
+./src/app
